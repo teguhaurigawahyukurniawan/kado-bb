@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Spesial Gift Buat Kamu 💞</title>
+  <title>Web Karya Aku Spesial Buat Kmu💞</title>
   <meta name="description" content="TikTok @feelthisray - Script HTML by feeldream.id">
   <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
   <meta name="description" content="Script HTML Untukmu">
@@ -18,7 +18,7 @@
 <body>
   
   <!-- Audio -->
-  <audio src="https://feeldreams.github.io/audio/angelbaby.mp3" id="linkmp3"></audio>
+  <audio src="" id="linkmp3"></audio>
   
   <!-- Background / Wallpaper -->
   <div class="background-overlay" data-src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDxPxdEWBDAyw0TWLqZ5z5Gzak103RGpxKBgW_m0kJ4-_ce2BflVdXqTHzbwGfcCzoC_jMrM3WSDbE9Rgj44d4NZC2oyykxuIfDblLQjdlCnU_qAvLw9qUH38FdpmDOYuOTtWFdIo8DUdS4xldaTxA17Ut_RjOSTb28jJMYDqN2yItm-v1OUomSHyeiyEz/s1600/89250.jpg"></div>
@@ -33,7 +33,7 @@
           <div class="letter-corner corner-tl"></div>
           <div class="letter-corner corner-br"></div>
           <div class="message">
-            <p>Alooo Kamuu! ✨</p>
+            <p>Hawoo Hawoo Hawoo! ✨</p>
           </div>
         </div>
         <div class="hearts">
@@ -49,7 +49,7 @@
       </div>
     </div>
     <div class="reset">
-      <button style="border-radius: 20px;padding:4px 12px;margin-top:-25px" onclick="bukaEnvelope()">Buka</button>
+      <button style="border-radius: 20px;padding:4px 12px;margin-top:-25px" onclick="bukaEnvelope()">Buka amplop nya bb!</button>
     </div>
   </div>
 
@@ -58,8 +58,8 @@
     <div class="decor decor-tl"></div>
     <div class="decor decor-br"></div>
     <canvas id="game-canvas"></canvas>
-    <h2 style="font-size:18.5px">A Little Game for You 🎁</h2>
-    <p style="font-size:14.5px">Balik 2 Kartu yang Sama! 🫣</p>
+    <h2 style="font-size:18.5px">Main Game Dlu bb Biar Ga Pikun 🎁</h2>
+    <p style="font-size:14.5px">Balik 2 Kartu yang Sama!</p>
     <div id="kotakPesan"></div>
     <div id="papanGame" class="papanGame"></div>
     <p id="statusGame"></p>
@@ -103,9 +103,60 @@
     </div>
     </div>
 
-    <p style="font-size:14.5px">Tutup matamu, buat permintaan,<br>lalu tiup lilinnya yaw! 🫣</p>
+    <p style="font-size:14.5px">Tutup mata kmu, buat permintaan,<br>trus tiup lilinnya yaaa! </p>
     <button onclick="tiupLilin()">Tiup Lilin 🌬️</button>
   </div>
+
+  <!-- Halaman 4: Pesan Akhir (Lama Hal3) -->
+  <div id="hal4" class="kotak sembunyi">
+    <div class="decor decor-tl"></div>
+    <div class="decor decor-br"></div>
+    <!-- Stiker Gif -->
+    <div id="stiker4" class="stiker">
+        <img id="stiker4a" src="https://htmlku.com/0/panda/kue.gif" />
+        <img id="stiker4b" class="sembunyi" src="https://htmlku.com/0/panda/semprot.gif" />
+        <img id="stiker4c" class="sembunyi" src="https://htmlku.com/0/panda/terlope.gif" />
+    </div>
+    <div id="containerPesan">
+	    <p id="teksCinta"></p>
+	    <p id="pesanAkhir"></p>
+	    <p id="teksLucu"></p>
+    </div>
+    <button style="display:none" onclick="shareWa()">Kirim ke Dia!</button>
+  </div>
+  <div class="tombol">
+    <button style="padding:4px 12px;" onclick="balasWa()">💌 from your best bf <br> (Ega yg Baik Hati)</button>
+  </div>
+  
+  <!-- Circle Animation --><div><div><div class="circ"><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div><div></div></div></div></div>
+
+  <script>
+    // Edit Icon Memory Game di Sini
+    const kartu = [
+	  { id: 3, icon: '🌺', pesan: '' },
+	  { id: 5, icon: '🎁', pesan: '' },
+	  { id: 1, icon: '🎉', pesan: '' },
+	  { id: 6, icon: '💘', pesan: '' },
+	  { id: 2, icon: '🥳', pesan: '' },
+	  { id: 4, icon: '💝', pesan: '' },
+	  { id: 1, icon: '🎉', pesan: '' },
+	  { id: 3, icon: '🌺', pesan: '' },
+	  { id: 5, icon: '🎁', pesan: '' },
+	  { id: 2, icon: '🥳', pesan: '' },
+	  { id: 4, icon: '💝', pesan: '' },
+	  { id: 6, icon: '💘', pesan: '' }
+	];
+
+    // Edit Kata-kata di Sini
+    const txtDoa = "<b style='font-size:20px'>Happy Birthday sayanggg! 🥳</b>";
+    const txtPesanAkhir = "Kita make a wish di hari ulang tahun kmu ini bb 😋 Semoga kmu selalu diberi kesehatan, hati yg tenang, dan langkah yg dimudahkan dalam setiap rencana baik kmu serta kebahagiaan selalu menyertaimu anjayy 🫶 (semoga aku ga kena marah trus) <br><br>Semoga di usia yg baru ini, kmu mkin kuat, mkin sabar, dan mkin percaya sama diri sendiri. Apa pun yg kmu impikan, pelan-pelan semoga satu per satu bisa terwujud dengan cara terbaik 💕 (semoga cpet dpet anjing husky sma mainecoon) <br><br>Semangat trus buat kejar semua keinginan kmuuu bb, jangan pernah takut gagal yaa, aku selalu dukung kmu dan support kmu di sini. Oh ya, jangan lupa buat selalu bersyukur yaa 🙏";
+    const txtLucu = "Terakhir,<br><b>Happy Level Up Day bb 🎉</b>And ...<br><b style='font-size:18px'>Have a Fabulous Birthday 🥳</b>";
+
+    const textWhatsapp = "Aku udah bacaaa 🫢 Maaciiwwwww yaaaa!";
+  </script>
+  <script src="https://htmlku.com/prod/kado/script.js"></script>
+</body>
+</html>  </div>
 
   <!-- Halaman 4: Pesan Akhir (Lama Hal3) -->
   <div id="hal4" class="kotak sembunyi">
